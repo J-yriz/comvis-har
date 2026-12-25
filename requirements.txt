@@ -1,0 +1,5 @@
+# Verified package pins matching /mnt/SATA/coding/mediapipe21 (Python 3.11).
+# Install with: python -m pip install -r requirements.txt
+numpy==1.26.4
+opencv-python==4.11.0.86
+mediapipe==0.10.21
