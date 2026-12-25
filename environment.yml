@@ -1,0 +1,16 @@
+# Reproducible Conda environment for 33-landmark full-body pose tracking (HAR).
+#   conda env create -f environment.yml
+#   conda activate har
+#
+# OpenCV is installed through pip only (never from conda into this env) so
+# there is a single cv2 build matching mediapipe==0.10.21.
+name: har
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - opencv-python==4.11.0.86
+      - mediapipe==0.10.21

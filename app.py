@@ -2,7 +2,7 @@
 
 Run from this directory:
 
-    conda activate handtracking
+    conda activate har
     python app.py
 """
 

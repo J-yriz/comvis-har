@@ -24,16 +24,24 @@ comvis-har/
 │   ├── one_euro_filter.py  # Scalar adaptive One Euro Filter
 │   └── landmark_smoother.py# 33x3 filter bank per track
 ├── models/                 # Auto-downloaded .task model directory
+├── environment.yml         # Conda environment definition (har)
 └── requirements.txt        # Verified package pins (Python 3.11)
 ```
 
 ## Setup
 
-Using the verified Conda environment (`Python 3.11`):
+Using Conda (`Python 3.11`):
 
 ```bash
-conda create -n handtracking python=3.11 -y
-conda activate handtracking
+conda env create -f environment.yml
+conda activate har
+```
+
+Or manually:
+
+```bash
+conda create -n har python=3.11 -y
+conda activate har
 python -m pip install -r requirements.txt
 ```
 
@@ -44,7 +52,7 @@ python -m pip install -r requirements.txt
 Run live camera tracking:
 
 ```bash
-conda activate handtracking
+conda activate har
 python app.py
 ```
 
